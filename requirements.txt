@@ -1,0 +1,10 @@
+flask
+torch
+transformers
+sentencepiece
+accelerate
+sacremoses
+protobuf
+waitress
+gunicorn
+numpy
