@@ -26,4 +26,6 @@ It uses:
 ---
 
 ## 🧱 Project Structure  
+Note -> train and finetune data sets are very large so i can not commit then in github
+
 
